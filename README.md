@@ -1,5 +1,5 @@
 - Student developer
-- JS, TypeScript, Python, ML
+- JS, TypeScript, Java, Python, ML
 
 <!---
 fuzzypicklz/fuzzypicklz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
